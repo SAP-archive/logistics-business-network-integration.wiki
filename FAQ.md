@@ -11,5 +11,5 @@ ans. In most cases shipper will have one LBN ID. However, if shippers want to se
   4. For creationDateTimeUTC, timezone will be only UTC or will we have to apply an offset?
 ans. Only UTC. No offset
 
-  5 Would SAP be sending trackID ?
+  5.  Would SAP be sending trackID ?
 ans. No. Carrier / Partner can generate a trackID and send to LBN. In subsequent update or delete calls, the trackID will be sent by LBN
