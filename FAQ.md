@@ -18,3 +18,6 @@
   5.  Would SAP be sending trackID ?
 
       No. Carrier / Partner can generate a trackID and send to LBN. In subsequent update or delete calls, the trackID will be sent by LBN
+
+  6.  While calling LBN OrderEvents endpoints, should the locationType be passed ?
+      LocationType field is optional. If an event has to be reported based on the a planned stop, only the stopId is sufficient. If the event has to be reported for a unplanned stop, locationType is optional. This will provide customers additional information.
